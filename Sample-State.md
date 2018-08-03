@@ -7,82 +7,82 @@
       1: {
         id: 1,
         name: "Dumbledore's Army",
-        is_group_chat: true
+        isGroupChat: true
       },
       2: {
         id: 2,
         name: "Death Eaters",
-        is_group_chat: true
+        isGroupChat: true
       },
       3: {
         id: 3,
         name: "Private Chat",
-        is_group_chat: false
+        isGroupChat: false
       }
     },
     users: {
       1: {
         id: 1,
-        first_name: "Harry",
-        last_name: "Potter",
-        birth_date: "07/31/1980"
+        firstName: "Harry",
+        lastName: "Potter",
+        birthDate: "07/31/1980"
         email: "harry@hogwarts.edu"
       },
       2: {
         id: 2,
-        first_name: "Draco",
-        last_name: "Malfoy",
-        birth_date: "06/05/1990"
+        firstName: "Draco",
+        lastName: "Malfoy",
+        birthDate: "06/05/1990"
         email: "draco@hogwarts.edu"
       }
     },
     messages: {
       1: {
         id: 1,
-        author_id: 1,
-        chat_id: 1,
+        authorId: 1,
+        chatId: 1,
         body: "Snape is such a plebe. I'd duel him any day",
-        created_at: '02/30/2018 10:30pm'
+        createdAt: '02/30/2018 10:30pm'
       },
       2: {
         id: 2,
-        author_id: 2,
-        chat_id: 2,
+        authorId: 2,
+        chatId: 2,
         body: "Guys, I'm kinda afraid to kill Dumbledore!!",
-        created_at: '03/20/2018 12:30pm'
+        createdAt: '03/20/2018 12:30pm'
       },
       3: {
         id: 3,
-        author_id: 1,
-        chat_id: 3,
+        authorId: 1,
+        chatId: 3,
         body: "BRO, YOU CAN'T JUST CALL PEOPLE MUD-BLOODS!",
-        created_at: '09/13/2018 12:30pm'
+        createdAt: '09/13/2018 12:30pm'
       },
     },
-    chat_users: {
+    chatUsers: {
       1: {
         id: 1,
-        user_id: 1,
-        chat_id: 1,
-        user_nickname: "The Boy Who Lived"
+        userId: 1,
+        chatId: 1,
+        userNickname: "The Boy Who Lived"
       },
       2: {
         id: 2,
-        user_id: 2,
-        chat_id: 2,
-        user_nickname: "Elite Pureblooded Wizard"
+        userId: 2,
+        chatId: 2,
+        userNickname: "Elite Pureblooded Wizard"
       },
       3: {
         id: 3,
-        user_id: 1,
-        chat_id: 3,
-        user_nickname: "Harry Potter"
+        userId: 1,
+        chatId: 3,
+        userNickname: "Harry Potter"
       },
       4: {
         id: 4,
-        user_id: 2,
-        chat_id: 3,
-        user_nickname: "Draco Malfoy"
+        userId: 2,
+        chatId: 3,
+        userNickname: "Draco Malfoy"
       },
     }
   },

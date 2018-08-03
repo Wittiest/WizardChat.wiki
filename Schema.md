@@ -28,6 +28,7 @@
 
 + `author_id` references `users`
 + index on `author_id`
++ index on `chat_id`
 
 ## `chat`
 | column name       | data type | details                   |

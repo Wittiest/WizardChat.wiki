@@ -2,7 +2,7 @@ Welcome to the WizardChat wiki!
 
 # WizardChat Design Documents
 
-[WizardChat Live]()
+[WizardChat Live](https://wizard-chat.herokuapp.com/)
 
 + [MVP list](mvp-list)
 + [Schema](schema)

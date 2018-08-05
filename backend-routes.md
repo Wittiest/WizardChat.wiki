@@ -7,15 +7,17 @@
 ## API Endpoints
 
 ### `users`
-+ `GET /api/users`
-  + JSON object with user_id keys and values as objects containing first/last names for the User Search feature
 + `GET /api/users/:id`
   + JSON object with current user's information
-+ `POST /api/users` - sign up
-
++ `POST /api/users`
+  + Sign up
++ `POST /api/user_search`
+  + JSON object with user_id keys and values as objects containing first/last names of users matching query
 ### `session`
-+ `POST /api/session` - log in
-+ `DELETE /api/session` - log out
++ `POST /api/session`
+  + log in
++ `DELETE /api/session`
+  + log out
 
 ### `chats`
 + `GET /api/chats/:id`

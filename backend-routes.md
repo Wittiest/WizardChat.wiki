@@ -8,7 +8,9 @@
 
 ### `users`
 + `GET /api/users`
-  + JSON object w/ user_id keys and values as objects containing first/last names for the User Search feature
+  + JSON object with user_id keys and values as objects containing first/last names for the User Search feature
++ `GET /api/users/:id`
+  + JSON object with current user's information
 + `POST /api/users` - sign up
 
 ### `session`

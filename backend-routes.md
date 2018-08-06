@@ -33,3 +33,4 @@
 
 ### `messages`
 + `POST /api/chats/:chat_id/messages`
+  + A user will post a message to the joins table through a route nested under chats

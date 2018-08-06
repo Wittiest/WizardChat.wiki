@@ -20,6 +20,7 @@ WizardChat, a Facebook Messenger clone, is a social media application that allow
     + create a nickname for each group
     + see other group members
     + add new users to the group after the initial group creation
+    + allow users to leave group
 
 ### 5. Direct Chats (08/14/2018, 1 day)
   + Logged in users can send and receive direct messages

@@ -33,7 +33,7 @@
 | column name       | data type | details                   |
 |-------------------|-----------|---------------------------|
 | `id`              | integer   | not null, primary key     |
-| `name`            | string    | .                         |
+| `name`            | string    |                           |
 | `is_group_chat`   | boolean   | not null                  |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |

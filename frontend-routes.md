@@ -16,7 +16,7 @@ The following routes, defined in `App`, will render above the `Footer`.
 + `/login`
   + LoginForm (Email / Password)
 + `/signup`
-  + SignUpForm (Email / Password / Name / Birthday)
+  + SignUpForm (Email / Password / Name)
 ## Authenticated User
 ### Main Component
 + `Main`

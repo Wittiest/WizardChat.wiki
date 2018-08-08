@@ -51,4 +51,3 @@
 + `user_id` references `users`  
 + `chat_id` references `chat`
 + index on `[:chat_id, :user_id], unique: true`
-+ index on `:user_id, unique: true`

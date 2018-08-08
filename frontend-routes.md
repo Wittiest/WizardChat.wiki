@@ -7,13 +7,10 @@ Our components are organized as follows:
       + `Github`
       + `LinkedIn`
 
-+ `/`
-  + AuthRoute that redirects to `/login` or `/chats`
-
 ## Unauthenticated User
 The following routes, defined in `App`, will render above the `Footer`.
 ### Routes
-+ `/login`
++ `/`
   + LoginForm (Email / Password)
 + `/signup`
   + SignUpForm (Email / Password / Name)

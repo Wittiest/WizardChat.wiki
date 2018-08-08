@@ -25,14 +25,12 @@
         id: 1,
         firstName: "Harry",
         lastName: "Potter",
-        birthDate: "07/31/1980"
         email: "harry@hogwarts.edu"
       },
       2: {
         id: 2,
         firstName: "Draco",
         lastName: "Malfoy",
-        birthDate: "06/05/1990"
         email: "draco@hogwarts.edu"
       }
     },

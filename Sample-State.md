@@ -16,7 +16,6 @@
       },
       3: {
         id: 3,
-        name: "Private Chat",
         isGroupChat: false
       }
     },

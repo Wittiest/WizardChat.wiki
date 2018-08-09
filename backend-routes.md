@@ -7,7 +7,7 @@
 ## API Endpoints
 
 ### `users`
-+ `GET /api/users/:id`
++ `GET /api/user/`
   + JSON object with current user's information
 + `POST /api/users`
   + Sign up

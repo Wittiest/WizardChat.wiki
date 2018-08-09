@@ -13,9 +13,6 @@
   + Sign up
 + `POST /api/user_search`
   + JSON object with user_id keys and values as objects containing first/last names of users matching query
-+ `GET api/users/:user_id/chats`
-  + JSON object with all chat's associated with a user
-    + includes data of chat id, name, newest message for preview
 
 ### `session`
 + `POST /api/session`
@@ -24,6 +21,9 @@
   + log out
 
 ### `chats`
++ `GET api/chats`
+  + JSON object with all chat's associated with current_user
+    + includes data of chat id, name, newest message for preview
 + `GET /api/chats/:id`
   + JSON object of chat's users, messages, name
 + `POST /api/chats`

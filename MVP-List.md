@@ -13,7 +13,10 @@ WizardChat, a Facebook Messenger clone, is a social media application that allow
 ### 3. Live Chat (08/11/2018, 2 days)
   + Users receive live chat updates
 
-### 4. Group Chats (08/13/2018, 2 days)
+### 4. Direct Chats (08/13/2018, 1 day)
+  + Logged in users can send and receive direct messages
+
+### 5. Group Chats (08/14/2018, 2 days)
   + Logged in users can:
     + create group messages
     + rename a group conversation
@@ -21,9 +24,6 @@ WizardChat, a Facebook Messenger clone, is a social media application that allow
     + see other group members
     + add new users to the group after the initial group creation
     + allow users to leave group
-
-### 5. Direct Chats (08/14/2018, 1 day)
-  + Logged in users can send and receive direct messages
 
 ### 6. User Search (08/15/2018, 1 day)
   + Users can search for a user based on first + last name
